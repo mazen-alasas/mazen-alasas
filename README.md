@@ -62,7 +62,30 @@ An end-to-end **NLP classification system** that identifies GitHub issue intent 
 </td>
 <td width="50%" valign="top">
 
-<h3>02 · ADAS Graduation Project</h3>
+<h3>02 · Bank Customer Churn</h3>
+
+<a href="https://bank-customer-churn-ml-ffdj7crpkwfurdxxsgarjk.streamlit.app/">
+<img src="https://img.shields.io/badge/Live_App-Explore-238636?style=flat-square" />
+</a>
+<a href="https://github.com/mazen-alasas/Bank-Customer-Churn-ML">
+<img src="https://img.shields.io/badge/Source_Code-GitHub-161B22?style=flat-square&logo=github" />
+</a>
+
+End-to-end ML pipeline predicting bank customer churn, with probability, risk band, and reasons.
+
+**Highlights**
+- **Sklearn pipeline** on 164,911 customers, with feature engineering
+- **0.889 ROC-AUC, 0.727 PR-AUC** (XGBoost, best of 3 models)
+- **A/B test kept the baseline** over the tuned model
+- **Streamlit app**: probability, risk band, and reasons (single + batch)
+
+</td>
+
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>03 · ADAS Graduation Project</h3>
 
 <a href="https://github.com/mazen-alasas/Graduation-Project">
 <img src="https://img.shields.io/badge/Source_Code-GitHub-161B22?style=flat-square&logo=github" />
@@ -75,28 +98,6 @@ An AI and IoT-enabled **Advanced Driver Assistance System** focused on improving
 - Driver face recognition & fatigue monitoring with OpenCV / Dlib
 - Forward Collision Warning
 - Real-time inference on Raspberry Pi + IoT vehicle communication
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>03 · Bank Customer Churn</h3>
-
-<a href="https://bank-customer-churn-ml-ffdj7crpkwfurdxxsgarjk.streamlit.app/">
-<img src="https://img.shields.io/badge/Live_App-Explore-238636?style=flat-square" />
-</a>
-<a href="https://github.com/mazen-alasas/Bank-Customer-Churn-ML">
-<img src="https://img.shields.io/badge/Source_Code-GitHub-161B22?style=flat-square&logo=github" />
-</a>
-
-An end-to-end ML pipeline for predicting bank customer churn, from EDA and feature engineering to deployment.
-
-**Highlights**
-- **86.53% accuracy, 63.38% F1-score** with XGBoost
-- EDA, preprocessing & feature engineering
-- Classification model comparison & evaluation
-- Interactive Streamlit app
 
 </td>
 <td width="50%" valign="top">
